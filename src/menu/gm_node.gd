@@ -4,30 +4,30 @@ extends Node2D
 ## GML-style input/mouse helpers. Logic runs at fixed 60 Hz in _physics_process,
 ## mirroring the original's frame-based step events.
 
-@export_storage var sprite_name := ""
-@export_storage var image_index := 0.0
-@export_storage var image_speed := 1.0
-@export_storage var image_blend := Color.WHITE
+@export var sprite_name := ""
+@export var image_index := 0.0
+@export var image_speed := 1.0
+@export var image_blend := Color.WHITE
 var image_alpha := 1.0
 ## GM object "visible" flag: false = helper object (solid blocks, spawns,
 ## angleanullers...) — never drawn, but collision/groups still work
-@export_storage var gm_visible := true
+@export var gm_visible := true
 ## static map object (no step logic): skips _physics_process entirely —
 ## 250+ per-frame GDScript calls saved; redraw on external change is the
 ## mutator's job (queue_redraw after setting image_alpha etc.)
-@export_storage var gm_static := false
+@export var gm_static := false
 var pixel_snap := false  # Game actors share the camera world-pixel lattice.
-@export_storage var image_xscale := 1.0
-@export_storage var image_yscale := 1.0
-@export_storage var sprite_rotation := 0.0
+@export var image_xscale := 1.0
+@export var image_yscale := 1.0
+@export var sprite_rotation := 0.0
 ## GameMaker depth (higher = drawn behind). z_index derives from it.
-@export_storage var depth := 0.0
+@export var depth := 0.0
 
 var _anim_accum := 0.0
 
 ## GameMaker object name (set by the scene generator), plus parent chain map
 ## mirroring the original object inheritance for group lookups.
-@export_storage var gm_name := ""
+@export var gm_name := ""
 
 const PARENT_OF := {
 	"obj_menu_togglebutton": "obj_menu_button",

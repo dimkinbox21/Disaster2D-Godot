@@ -1,5 +1,11 @@
 ; Engine configuration file.
-; Sonic.exe The Disaster 2D Remake — Godot client
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
 config_version=5
 
 [application]
@@ -11,16 +17,6 @@ config/features=PackedStringArray("4.7", "GL Compatibility")
 [audio]
 
 buses/default_bus_layout=""
-
-[display]
-
-window/size/viewport_width=480
-window/size/viewport_height=270
-window/size/window_width_override=480
-window/size/window_height_override=270
-window/stretch/mode="viewport"
-window/stretch/aspect="keep"
-window/stretch/scale_mode="integer"
 
 [autoload]
 
@@ -35,17 +31,22 @@ Achievements="*res://src/autoload/achievements.gd"
 GameAudio="*res://src/autoload/game_audio.gd"
 Net="*res://src/autoload/net.gd"
 
-[input_devices]
+[display]
 
-pointing/emulate_touch_from_mouse=false
+window/size/viewport_width=480
+window/size/viewport_height=270
+window/size/window_width_override=480
+window/size/window_height_override=270
+window/stretch/mode="viewport"
+window/stretch/scale_mode="integer"
 
-[physics]
+[editor_plugins]
 
-common/physics_ticks_per_second=60
+enabled=PackedStringArray("res://addons/map_editor/plugin.cfg")
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
-textures/canvas_textures/default_texture_filter=0
 environment/defaults/default_clear_color=Color(0, 0, 0, 1)

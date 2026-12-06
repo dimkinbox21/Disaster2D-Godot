@@ -180,8 +180,8 @@ func _gm_step() -> void:
 		return
 	if not canUse or voteKick:
 		return
-	# Enter / T toggles chat (KeyPress_13 / KeyPress_84)
-	if kp(GM.VK_ENTER) or kp(84):
+	# Enter toggles/sends; T only opens chat, as in KeyPress_84.
+	if kp(GM.VK_ENTER) or (kp(84) and not chatMode):
 		chatMode = not chatMode
 		if chatMode:
 			GM.keyboard_string = chatMsg

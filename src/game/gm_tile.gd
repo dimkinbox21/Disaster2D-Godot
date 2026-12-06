@@ -3,8 +3,8 @@ extends GMNode
 ## draws the 1024x1024 region (chunk_x, chunk_y) of frame `image_index`
 ## at the node position — assembling the level art without overlaps.
 
-@export_storage var chunk_x := 0
-@export_storage var chunk_y := 0
+@export var chunk_x := 0
+@export var chunk_y := 0
 
 
 func _gm_draw() -> void:

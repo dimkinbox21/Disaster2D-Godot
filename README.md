@@ -5,7 +5,7 @@ A Godot port of **Sonic.exe The Disaster 2D Remake**, maintained by
 
 ![Godot](https://img.shields.io/badge/Godot-4.7.2-478cbf)
 ![Platform](https://img.shields.io/badge/Windows-x86__64-blue)
-![Build](https://img.shields.io/badge/build-1131-green)
+![Build](https://img.shields.io/badge/build-1131.1-green)
 
 ## Download and play
 
@@ -15,7 +15,7 @@ A Godot port of **Sonic.exe The Disaster 2D Remake**, maintained by
 
 To host a game, download the matching [DisasterServer](https://github.com/dimkinbox21/DisasterServer-Godot/releases/latest)
 release and run **DisasterServer.exe**. Client and server must use the same build.
-Build **1131** requires server build **1131**. It includes the earlier menu,
+Client **1131.1** uses protocol **1131** and works with server build **1131**. It includes the earlier menu,
 address-whitespace and save-import fixes.
 Godot does not need to be installed to play a release build. No BAT launchers are required.
 
@@ -86,3 +86,9 @@ are excluded from Git.
 Original game and GameMaker source: **Team Exe Empire**.
 The original MIT notice is retained in [LICENSE.md](LICENSE.md).
 Godot: [Godot Engine](https://godotengine.org/), distributed under the MIT license.
+
+## Map editor
+
+Open the source project in Godot 4.7.2. The included Disaster Map Editor plugin
+previews map sprites and helpers and edits JSON map objects. See
+[Map editing](docs/MAP_EDITOR.md) for saving, copying maps and server geometry export.
